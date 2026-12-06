@@ -1,0 +1,20 @@
+# Секреты и локальные настройки
+.env
+.venv/
+venv/
+
+# Мусор Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Мусор Node.js
+node_modules/
+
+# Временные файлы
+out.png
+*.log
+
+# IDE
+.idea/
+.vscode/
