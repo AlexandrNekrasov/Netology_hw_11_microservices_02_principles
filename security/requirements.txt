@@ -1,0 +1,6 @@
+Flask>=2.2.0
+prometheus_flask_exporter>=0.23.2
+Jinja2>=3.0.0
+PyJwt==2.0.1
+passlib==1.7.4
+PyJWT==2.0.1
